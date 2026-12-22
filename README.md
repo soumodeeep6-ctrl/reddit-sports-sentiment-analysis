@@ -1,9 +1,5 @@
 # **NLP Final Project Report: Sports Fans Sentiment Analysis**
 
-| Jianfeng Ke | Sameed Khan | Daheng Kuang | Sean Lynch | Anveshak Rathore | 
-  |-------------|-------------|--------------|------------|------------------| 
-  | 02031747    | 01987789    | 01891533     | 01858462   | 02036112         |
-
 ## Abstract
 
 The project looks at the sentiments of sports fans in different
